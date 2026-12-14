@@ -1,0 +1,18 @@
+evidence:
+  - id: EVID-001
+    source_kind: git_tree
+    revision: c1490c7983644f68facfc267c20156546e81bd4f
+    observed_at: "2026-12-14T02:50:23+00:00"
+    observation: 820 tracked paths outside RIKB and host skill directories.
+  - id: EVID-002
+    source_file: Cargo.toml
+    revision: c1490c7983644f68facfc267c20156546e81bd4f
+    observation: The reviewed revision includes Cargo.toml at the root.
+  - id: EVID-003
+    source_file: LICENSE
+    revision: c1490c7983644f68facfc267c20156546e81bd4f
+    observation: The reviewed revision includes LICENSE at the root.
+  - id: EVID-004
+    source_file: README.md
+    revision: c1490c7983644f68facfc267c20156546e81bd4f
+    observation: The reviewed revision includes README.md at the root.

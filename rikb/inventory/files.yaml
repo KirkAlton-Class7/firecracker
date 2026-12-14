@@ -1,0 +1,32 @@
+revision: c1490c7983644f68facfc267c20156546e81bd4f
+total: 820
+root_landmarks:
+  - Cargo.toml
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .rs
+    count: 362
+    kind: Rust
+  - extension: .py
+    count: 154
+    kind: Python
+  - extension: .md
+    count: 66
+    kind: Markdown
+  - extension: .png
+    count: 19
+    kind: PNG
+  - extension: .sh
+    count: 17
+    kind: shell
+  - extension: .c
+    count: 14
+    kind: C
+  - extension: .yml
+    count: 9
+    kind: YAML
+  - extension: .svg
+    count: 6
+    kind: SVG
+reproduce: git ls-tree -r --name-only <revision>
