@@ -19,3 +19,6 @@ tags
 /resources/aarch64
 redundant_seccomp_rules_build
 test_instrumented_firecracker_build
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
